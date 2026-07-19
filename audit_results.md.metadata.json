@@ -1,0 +1,5 @@
+{
+  "summary": "Detailed audit of logical errors across AnnotationInspector.tsx, AnnotationOverlay.tsx, and PdfViewer.tsx. Covers 4 bugs (stale closure in freehand drawing, stale observer callback, hardcoded highlight color, naming inconsistency), 4 latent/edge-case issues (contentEditable re-render data loss, stale mouseUp closure, missing arrow threshold, non-standard shift-selection), and 2 minor issues.",
+  "updatedAt": "2026-07-19T09:20:12.028535Z",
+  "userFacing": true
+}
